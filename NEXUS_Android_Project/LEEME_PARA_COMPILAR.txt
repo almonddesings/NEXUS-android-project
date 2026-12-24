@@ -1,0 +1,22 @@
+NEXUS — Proyecto Android para generar tu APK
+
+REQUISITOS
+- Android Studio instalado en Windows.
+- En Android Studio, instala Android SDK Platform 35 y Android SDK Build-Tools.
+- JDK 17 (Android Studio incluye una versión compatible).
+
+PASOS
+1. Extrae la carpeta NEXUS_Android_Project.
+2. Abre Android Studio > Open y selecciona la carpeta NEXUS_Android_Project (la que contiene settings.gradle).
+3. Acepta Trust Project y espera a que termine Gradle Sync. Si pregunta por instalar SDK 35, acepta.
+4. Si Android Studio ofrece actualizar el plugin de Gradle automáticamente, por ahora elige no actualizar.
+5. Menú Build > Build Bundle(s) / APK(s) > Build APK(s).
+6. Al terminar, pulsa locate en la notificación. El APK estará en:
+   app/build/outputs/apk/debug/app-debug.apk
+7. Copia app-debug.apk al teléfono e instálalo. Si Android lo bloquea, habilita temporalmente "Permitir desde esta fuente" para la app desde la que abriste el APK.
+
+NOTAS
+- Esta app envuelve la versión HTML de NEXUS en un WebView Android.
+- Los datos de notas/listas se guardan en el almacenamiento local del WebView.
+- Esta es una APK debug para uso personal, no una versión firmada para Play Store.
+- No borres los datos de la aplicación si quieres conservar las notas locales.
